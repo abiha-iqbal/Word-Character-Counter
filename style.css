@@ -1,0 +1,32 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+   background-color:#328ca8;
+}
+
+h1{
+    color:#ffffff;
+    margin:3rem;
+}
+
+#container{
+    background-color:#e8e7e7;
+    height:15rem;
+    width:28rem;
+    margin:5rem;
+    padding:1rem;
+    cursor:pointer;
+}
+
+input{
+  height:6rem;
+  width:26rem;
+  border:none;
+  font-size:2rem;
+  cursor:pointer;
+}
